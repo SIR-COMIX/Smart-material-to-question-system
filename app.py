@@ -2,6 +2,11 @@ from flask import Flask, request, render_template, flash, redirect, url_for,sess
 from objective import ObjectiveTest
 from subjective import SubjectiveTest
 
+import nltk
+
+nltk.download('punkt')
+nltk.download('punkt_tab')
+
 app = Flask(__name__)
 
 app.secret_key= 'aica2'
